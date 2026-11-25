@@ -3,3 +3,6 @@
 *.tmp
 tools/merge-parts
 tools/merge-parts.exe
+/TODO.ko.md
+/TODO.DONE.ko.md
+/HANDOFF.ko.md
